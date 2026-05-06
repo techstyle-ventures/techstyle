@@ -252,9 +252,16 @@
 
 
 /* ====================================================
-   6. CONTACT FORM (CLIENT-SIDE DEMO)
+   6. CONTACT FORM
    ==================================================== */
 (function initForm() {
+  // ── Replace this with your Formspree endpoint ──────────────────────────────
+  // 1. Sign up free at https://formspree.io
+  // 2. Create a new form and copy the endpoint (e.g. https://formspree.io/f/abcdefgh)
+  // 3. Paste it below
+  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
+  // ───────────────────────────────────────────────────────────────────────────
+
   const form  = document.getElementById('contact-form');
   const toast = document.getElementById('toast');
   if (!form || !toast) return;
@@ -265,19 +272,67 @@
     setTimeout(() => { toast.className = ''; }, 4500);
   }
 
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const btn = form.querySelector('.form-submit');
-    btn.disabled = true;
-    btn.textContent = 'Sending…';
+  function validateForm() {
+    const required = form.querySelectorAll('[required]');
+    for (const field of required) {
+      if (!field.value.trim()) {
+        field.focus();
+        showToast('Please fill in all required fields.', 'error');
+        return false;
+      }
+      // Use the browser's built-in ValidityState for type-specific checks (e.g. email format)
+      if (field.validity && !field.validity.valid) {
+        field.focus();
+        showToast('Please enter a valid email address.', 'error');
+        return false;
+      }
+    }
+    return true;
+  }
 
-    // Simulate async submission
-    setTimeout(() => {
-      form.reset();
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+
+    if (FORMSPREE_ENDPOINT.includes('YOUR_FORM_ID')) {
+      console.error(
+        '[Contact form] Formspree endpoint not configured. ' +
+        'Replace YOUR_FORM_ID in script.js with your real Formspree form ID.'
+      );
+      showToast('Contact form is not configured yet. Please check back later.', 'error');
+      return;
+    }
+
+    if (!validateForm()) return;
+
+    const btn = form.querySelector('.form-submit');
+    // The button label lives inside a <span>; fall back to the button itself if absent
+    const btnSpan = btn.querySelector('span') || btn;
+    btn.disabled  = true;
+    btnSpan.textContent = 'Sending…';
+
+    try {
+      const data = new FormData(form);
+      const res  = await fetch(FORMSPREE_ENDPOINT, {
+        method:  'POST',
+        body:    data,
+        headers: { Accept: 'application/json' },
+      });
+
+      if (res.ok) {
+        form.reset();
+        showToast("Your message was sent! We'll be in touch soon.");
+      } else {
+        const json = await res.json().catch(() => ({}));
+        const msg  = (json.errors && json.errors.map(err => err.message).join(', ')) ||
+                     'Submission failed. Please try again.';
+        showToast(msg, 'error');
+      }
+    } catch {
+      showToast('Network error. Please check your connection and try again.', 'error');
+    } finally {
       btn.disabled = false;
-      btn.textContent = 'Send Message →';
-      showToast("Your message was sent! We'll be in touch soon.");
-    }, 1400);
+      btnSpan.textContent = 'Send Message →';
+    }
   });
 }());
 
