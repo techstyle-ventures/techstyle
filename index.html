@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TechStyle Ventures – Scalable end-to-end software solutions for all business needs. We build modern web, mobile, cloud and AI-powered applications." />
+  <meta name="theme-color" content="#0a0a1a" />
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="TechStyle Ventures – Scalable Software Solutions" />
+  <meta property="og:description" content="End-to-end software solutions for all business needs." />
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://techstyleventures.com" />
+
+  <title>TechStyle Ventures – Scalable Software Solutions</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%236c63ff'/><text y='46' x='10' font-size='42' font-family='sans-serif' fill='white'>T</text></svg>" />
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav id="main-nav" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo" aria-label="TechStyle Ventures home">
+      <span class="logo-icon" aria-hidden="true">⚡</span>
+      TechStyle<span class="gradient-text">Ventures</span>
+    </a>
+
+    <ul class="nav-links" id="nav-links" role="menubar">
+      <li role="none"><a href="#services" role="menuitem">Services</a></li>
+      <li role="none"><a href="#about"    role="menuitem">About</a></li>
+      <li role="none"><a href="#process"  role="menuitem">Process</a></li>
+      <li role="none"><a href="#tech"     role="menuitem">Tech Stack</a></li>
+      <li role="none"><a href="#contact"  role="menuitem" class="nav-cta">Get Started</a></li>
+    </ul>
+
+    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+
+  <!-- ==================== HERO ==================== -->
+  <section id="hero" aria-label="Hero">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+    <!-- ambient glows -->
+    <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot" aria-hidden="true"></span>
+        Now accepting new projects for 2025
+      </div>
+
+      <h1 class="hero-title">
+        We Build<br />
+        <span class="gradient-text" id="typewriter-text">End-to-End Software Solutions</span><span class="typewriter-cursor" aria-hidden="true"></span>
+      </h1>
+
+      <p class="hero-sub">
+        TechStyle Ventures delivers scalable, high-performance software that powers modern businesses —
+        from nimble startups to global enterprises.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">
+          <span>Start Your Project</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a href="#services" class="btn-outline">
+          <span aria-hidden="true">▶</span>
+          Explore Services
+        </a>
+      </div>
+
+      <div class="hero-stats" aria-label="Key metrics">
+        <div class="hero-stat">
+          <span class="num gradient-text" data-count="200" data-suffix="+" aria-label="200+ projects delivered">0+</span>
+          <span class="lbl">Projects Delivered</span>
+        </div>
+        <div class="hero-stat">
+          <span class="num gradient-text-2" data-count="98" data-suffix="%" aria-label="98% client satisfaction">0%</span>
+          <span class="lbl">Client Satisfaction</span>
+        </div>
+        <div class="hero-stat">
+          <span class="num gradient-text" data-count="12" data-suffix="+" aria-label="12+ years experience">0+</span>
+          <span class="lbl">Years Experience</span>
+        </div>
+        <div class="hero-stat">
+          <span class="num gradient-text-2" data-count="50" data-suffix="+" aria-label="50+ expert team members">0+</span>
+          <span class="lbl">Expert Team</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="arrow"></div>
+    </div>
+  </section>
+
+
+  <!-- ==================== MARQUEE LOGOS ==================== -->
+  <div id="logos" aria-label="Trusted by leading companies">
+    <div class="marquee-wrap" aria-hidden="true">
+      <!-- First copy -->
+      <div class="marquee-item"><span class="mi-icon">🌐</span> Web Development</div>
+      <div class="marquee-item"><span class="mi-icon">📱</span> Mobile Apps</div>
+      <div class="marquee-item"><span class="mi-icon">☁️</span> Cloud Infrastructure</div>
+      <div class="marquee-item"><span class="mi-icon">🤖</span> AI &amp; Machine Learning</div>
+      <div class="marquee-item"><span class="mi-icon">🔐</span> Cybersecurity</div>
+      <div class="marquee-item"><span class="mi-icon">📊</span> Data Analytics</div>
+      <div class="marquee-item"><span class="mi-icon">🚀</span> DevOps &amp; CI/CD</div>
+      <div class="marquee-item"><span class="mi-icon">🎨</span> UI / UX Design</div>
+      <div class="marquee-item"><span class="mi-icon">🔗</span> API Integration</div>
+      <div class="marquee-item"><span class="mi-icon">⚙️</span> Automation</div>
+      <!-- Duplicate for seamless loop -->
+      <div class="marquee-item"><span class="mi-icon">🌐</span> Web Development</div>
+      <div class="marquee-item"><span class="mi-icon">📱</span> Mobile Apps</div>
+      <div class="marquee-item"><span class="mi-icon">☁️</span> Cloud Infrastructure</div>
+      <div class="marquee-item"><span class="mi-icon">🤖</span> AI &amp; Machine Learning</div>
+      <div class="marquee-item"><span class="mi-icon">🔐</span> Cybersecurity</div>
+      <div class="marquee-item"><span class="mi-icon">📊</span> Data Analytics</div>
+      <div class="marquee-item"><span class="mi-icon">🚀</span> DevOps &amp; CI/CD</div>
+      <div class="marquee-item"><span class="mi-icon">🎨</span> UI / UX Design</div>
+      <div class="marquee-item"><span class="mi-icon">🔗</span> API Integration</div>
+      <div class="marquee-item"><span class="mi-icon">⚙️</span> Automation</div>
+    </div>
+  </div>
+
+
+  <!-- ==================== SERVICES ==================== -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Comprehensive <span class="gradient-text">Software Services</span></h2>
+        <p class="section-sub">From ideation to deployment and beyond — we handle every layer of your technology stack.</p>
+      </div>
+
+      <div class="services-grid stagger">
+
+        <article class="service-card reveal" style="--card-gradient:linear-gradient(135deg,rgba(108,99,255,.1),rgba(139,92,246,.05))">
+          <div class="service-icon" style="background:linear-gradient(135deg,rgba(108,99,255,.2),rgba(139,92,246,.1))">🌐</div>
+          <h3>Web Development</h3>
+          <p>High-performance web applications built with modern frameworks. Responsive, accessible, and optimised for speed.</p>
+          <a href="#contact" class="service-link">Get a quote →</a>
+        </article>
+
+        <article class="service-card reveal" style="--card-gradient:linear-gradient(135deg,rgba(255,101,132,.1),rgba(255,101,132,.05))">
+          <div class="service-icon" style="background:linear-gradient(135deg,rgba(255,101,132,.2),rgba(255,101,132,.08))">📱</div>
+          <h3>Mobile Applications</h3>
+          <p>Native and cross-platform iOS &amp; Android apps that deliver seamless experiences on every device.</p>
+          <a href="#contact" class="service-link">Get a quote →</a>
+        </article>
+
+        <article class="service-card reveal" style="--card-gradient:linear-gradient(135deg,rgba(67,233,123,.1),rgba(56,249,215,.05))">
+          <div class="service-icon" style="background:linear-gradient(135deg,rgba(67,233,123,.2),rgba(56,249,215,.08))">☁️</div>
+          <h3>Cloud &amp; DevOps</h3>
+          <p>Scalable cloud infrastructure on AWS, GCP, and Azure. Automated CI/CD pipelines and container orchestration.</p>
+          <a href="#contact" class="service-link">Get a quote →</a>
+        </article>
+
+        <article class="service-card reveal" style="--card-gradient:linear-gradient(135deg,rgba(251,191,36,.1),rgba(251,191,36,.05))">
+          <div class="service-icon" style="background:linear-gradient(135deg,rgba(251,191,36,.2),rgba(251,191,36,.08))">🤖</div>
+          <h3>AI &amp; Machine Learning</h3>
+          <p>Intelligent solutions — from recommendation engines and NLP to computer vision and predictive analytics.</p>
+          <a href="#contact" class="service-link">Get a quote →</a>
+        </article>
+
+        <article class="service-card reveal" style="--card-gradient:linear-gradient(135deg,rgba(236,72,153,.1),rgba(236,72,153,.05))">
+          <div class="service-icon" style="background:linear-gradient(135deg,rgba(236,72,153,.2),rgba(236,72,153,.08))">🔐</div>
+          <h3>Cybersecurity</h3>
+          <p>End-to-end security audits, penetration testing, compliance readiness, and proactive threat monitoring.</p>
+          <a href="#contact" class="service-link">Get a quote →</a>
+        </article>
+
+        <article class="service-card reveal" style="--card-gradient:linear-gradient(135deg,rgba(20,184,166,.1),rgba(20,184,166,.05))">
+          <div class="service-icon" style="background:linear-gradient(135deg,rgba(20,184,166,.2),rgba(20,184,166,.08))">📊</div>
+          <h3>Data &amp; Analytics</h3>
+          <p>Turn raw data into actionable insights. Custom dashboards, ETL pipelines, data warehousing, and BI tooling.</p>
+          <a href="#contact" class="service-link">Get a quote →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== ABOUT ==================== -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Visual -->
+        <div class="about-visual reveal">
+          <div class="about-card-stack">
+            <div class="about-img-card main" aria-hidden="true">💡</div>
+            <div class="about-img-card secondary" aria-hidden="true">🚀</div>
+            <div class="about-badge-float" role="status">
+              <span class="badge-dot" aria-hidden="true"></span>
+              Live projects: 24
+            </div>
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="about-text reveal">
+          <span class="section-tag">About Us</span>
+          <h2>Building Tomorrow's <span class="gradient-text">Technology</span> Today</h2>
+          <p>TechStyle Ventures is a full-service technology partner helping businesses of every size compete and grow in the digital era. We believe great software is the intersection of elegant engineering and intuitive design.</p>
+          <p>Our distributed team of engineers, designers, and strategists has shipped products used by millions of people across 40+ countries.</p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <span class="pillar-icon" aria-hidden="true">⚡</span>
+              <div>
+                <h4>Speed to Market</h4>
+                <p>Rapid iteration without cutting corners.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon" aria-hidden="true">🎯</span>
+              <div>
+                <h4>Business Alignment</h4>
+                <p>Tech decisions rooted in real ROI.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon" aria-hidden="true">🔒</span>
+              <div>
+                <h4>Security-First</h4>
+                <p>Enterprise-grade security by default.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon" aria-hidden="true">📈</span>
+              <div>
+                <h4>Infinite Scale</h4>
+                <p>Architecture that grows with you.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== STATS ==================== -->
+  <section id="stats" aria-label="Company statistics">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="stat-num" data-count="200" data-suffix="+">0+</div>
+        <div class="stat-label">Projects Delivered</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-num" data-count="40" data-suffix="+">0+</div>
+        <div class="stat-label">Countries Served</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-num" data-count="98" data-suffix="%">0%</div>
+        <div class="stat-label">Client Satisfaction</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-num" data-count="12" data-suffix="yrs">0yrs</div>
+        <div class="stat-label">Industry Experience</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== PROCESS ==================== -->
+  <section id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">How We Work</span>
+        <h2 class="section-title">Our <span class="gradient-text">Proven Process</span></h2>
+        <p class="section-sub">A transparent, collaborative workflow designed to deliver exceptional results on time and on budget.</p>
+      </div>
+
+      <div class="process-steps">
+
+        <div class="process-step reveal">
+          <div class="step-num" aria-hidden="true">01</div>
+          <div class="step-body">
+            <h3>Discovery &amp; Strategy</h3>
+            <p>We start by understanding your business goals, target users, technical constraints, and competitive landscape. This phase produces a clear product brief, technical architecture outline, and a realistic roadmap.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-num" aria-hidden="true">02</div>
+          <div class="step-body">
+            <h3>Design &amp; Prototyping</h3>
+            <p>Our UX/UI team creates wireframes, interactive prototypes, and full-fidelity designs that are tested with real users before a single line of production code is written.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-num" aria-hidden="true">03</div>
+          <div class="step-body">
+            <h3>Agile Development</h3>
+            <p>Two-week sprints with daily updates, a live staging environment, and continuous deployment. You get visibility into every commit and can provide feedback at any time.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-num" aria-hidden="true">04</div>
+          <div class="step-body">
+            <h3>QA &amp; Security Testing</h3>
+            <p>Automated unit, integration, and end-to-end test suites — plus manual exploratory testing and security audits before every major release.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-num" aria-hidden="true">05</div>
+          <div class="step-body">
+            <h3>Launch &amp; Scale</h3>
+            <p>Zero-downtime deployments on your preferred cloud. Post-launch we monitor performance, iterate based on user data, and scale infrastructure to match growth.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== TECH STACK ==================== -->
+  <section id="tech">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Technology</span>
+        <h2 class="section-title">Our <span class="gradient-text">Tech Stack</span></h2>
+        <p class="section-sub">We choose the right tool for every job, working with battle-tested technologies and the latest innovations.</p>
+      </div>
+
+      <div class="tech-grid stagger">
+        <div class="tech-item reveal"><span class="ti-icon">⚛️</span><span class="ti-name">React</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">▲</span><span class="ti-name">Next.js</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">🟦</span><span class="ti-name">TypeScript</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">🟩</span><span class="ti-name">Node.js</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">🐍</span><span class="ti-name">Python</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">🐹</span><span class="ti-name">Go</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">🍃</span><span class="ti-name">MongoDB</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">🐘</span><span class="ti-name">PostgreSQL</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">🔴</span><span class="ti-name">Redis</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">🐳</span><span class="ti-name">Docker</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">☸️</span><span class="ti-name">Kubernetes</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">🟠</span><span class="ti-name">AWS</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">🔵</span><span class="ti-name">Azure</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">🌩️</span><span class="ti-name">GCP</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">🧠</span><span class="ti-name">TensorFlow</span></div>
+        <div class="tech-item reveal"><span class="ti-icon">📱</span><span class="ti-name">React Native</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Client Stories</span>
+        <h2 class="section-title">What Our <span class="gradient-text">Clients Say</span></h2>
+        <p class="section-sub">We measure our success by the growth of our clients.</p>
+      </div>
+
+      <div class="testimonials-grid stagger">
+
+        <div class="testimonial-card reveal">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>TechStyle Ventures transformed our legacy platform into a modern, cloud-native application that processes 10x more transactions with half the infrastructure cost. Simply exceptional work.</blockquote>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#6c63ff,#8b5cf6)" aria-hidden="true">S</div>
+            <div>
+              <div class="reviewer-name">Sarah Mitchell</div>
+              <div class="reviewer-title">CTO, FinTech Corp</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>From day one, the team understood our vision. They delivered our e-commerce platform ahead of schedule and it scaled flawlessly from launch day one — handling 50,000 concurrent users.</blockquote>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#ff6584,#ec4899)" aria-hidden="true">J</div>
+            <div>
+              <div class="reviewer-name">James Okafor</div>
+              <div class="reviewer-title">Founder, RetailX</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>The AI recommendation engine TechStyle built increased our user engagement by 340% and average order value by 28%. Best technology investment we've ever made.</blockquote>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#43e97b,#14b8a6)" aria-hidden="true">A</div>
+            <div>
+              <div class="reviewer-name">Anika Sharma</div>
+              <div class="reviewer-title">VP Product, GrowthLabs</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== CTA BANNER ==================== -->
+  <section id="cta" aria-label="Call to action">
+    <div class="container">
+      <span class="section-tag reveal">Ready to Start?</span>
+      <h2 class="reveal">Let's Build Something <span class="gradient-text">Extraordinary</span></h2>
+      <p class="reveal">Whether you have a fully-formed idea or just a problem to solve, we're ready to turn it into reality.</p>
+      <a href="#contact" class="btn-primary reveal">
+        <span>Schedule a Free Consultation</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ==================== CONTACT ==================== -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div class="contact-info reveal">
+          <span class="section-tag">Contact Us</span>
+          <h2>Let's Start a <span class="gradient-text">Conversation</span></h2>
+          <p>Tell us about your project and we'll get back to you within one business day with a tailored proposal.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="ci-icon" aria-hidden="true">📧</div>
+              <div>
+                <div class="ci-label">Email</div>
+                <div class="ci-value">hello@techstyleventures.com</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="ci-icon" aria-hidden="true">📞</div>
+              <div>
+                <div class="ci-label">Phone</div>
+                <div class="ci-value">+1 (555) 000-1234</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="ci-icon" aria-hidden="true">📍</div>
+              <div>
+                <div class="ci-label">Headquarters</div>
+                <div class="ci-value">San Francisco, CA — New York — London</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="ci-icon" aria-hidden="true">⏰</div>
+              <div>
+                <div class="ci-label">Response Time</div>
+                <div class="ci-value">Within 1 Business Day</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="reveal">
+          <form id="contact-form" class="contact-form" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cf-name">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="cf-name" name="name" placeholder="Jane Smith" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="cf-email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="cf-email" name="email" placeholder="jane@company.com" required autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cf-company">Company</label>
+                <input type="text" id="cf-company" name="company" placeholder="Acme Corp" autocomplete="organization" />
+              </div>
+              <div class="form-group">
+                <label for="cf-service">Service Needed</label>
+                <select id="cf-service" name="service">
+                  <option value="">Select a service…</option>
+                  <option>Web Development</option>
+                  <option>Mobile Application</option>
+                  <option>Cloud &amp; DevOps</option>
+                  <option>AI &amp; Machine Learning</option>
+                  <option>Cybersecurity</option>
+                  <option>Data &amp; Analytics</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cf-budget">Estimated Budget</label>
+              <select id="cf-budget" name="budget">
+                <option value="">Select a range…</option>
+                <option>Under $10,000</option>
+                <option>$10,000 – $50,000</option>
+                <option>$50,000 – $150,000</option>
+                <option>$150,000 – $500,000</option>
+                <option>$500,000+</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="cf-message">Project Details <span aria-hidden="true">*</span></label>
+              <textarea id="cf-message" name="message" placeholder="Tell us about your project, goals, timeline…" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary form-submit">
+              <span>Send Message →</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" aria-label="TechStyle Ventures home">
+            <span class="logo-icon" aria-hidden="true">⚡</span>
+            TechStyle<span class="gradient-text">Ventures</span>
+          </a>
+          <p>Scalable end-to-end software solutions for every business need. We turn your boldest ideas into production-ready products.</p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="https://twitter.com" class="social-link" aria-label="Twitter" target="_blank" rel="noopener noreferrer">𝕏</a>
+            <a href="https://linkedin.com" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">in</a>
+            <a href="https://github.com" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 5.4 18.3 5.7 18.3 5.7c.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.2 5.7.4.3.8 1 .8 2v3c0 .4.2.7.8.6C20.2 21.4 23.5 17.1 23.5 12 23.5 5.7 18.3.5 12 .5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Mobile Apps</a></li>
+            <li><a href="#services">Cloud &amp; DevOps</a></li>
+            <li><a href="#services">AI &amp; ML</a></li>
+            <li><a href="#services">Cybersecurity</a></li>
+            <li><a href="#services">Data Analytics</a></li>
+          </ul>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#process">Our Process</a></li>
+            <li><a href="#testimonials">Case Studies</a></li>
+            <li><a href="#tech">Tech Stack</a></li>
+            <li><a href="#contact">Careers</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal -->
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#contact">Privacy Policy</a></li>
+            <li><a href="#contact">Terms of Service</a></li>
+            <li><a href="#contact">Cookie Policy</a></li>
+            <li><a href="#contact">Security</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 TechStyle Ventures. All rights reserved.</p>
+        <p>Built with ❤️ by the TechStyle team</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="alert" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
