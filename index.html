@@ -3,606 +3,959 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="TechStyle Ventures – Scalable end-to-end software solutions for all business needs. We build modern web, mobile, cloud and AI-powered applications." />
-  <meta name="theme-color" content="#0a0a1a" />
+  <meta name="description" content="TechStyle Ventures builds autonomous AI agents, intelligent workflows, and custom AI applications that eliminate repetitive work and scale business operations." />
+  <meta name="theme-color" content="#08080a" />
 
-  <!-- Open Graph -->
-  <meta property="og:title"       content="TechStyle Ventures – Scalable Software Solutions" />
-  <meta property="og:description" content="End-to-end software solutions for all business needs." />
-  <meta property="og:type"        content="website" />
-  <meta property="og:url"         content="https://techstyleventures.com" />
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="TechStyle Ventures – Agentic AI Solutions" />
+  <meta property="og:description" content="We design autonomous AI agents, intelligent workflows, and custom AI applications that help businesses scale operations and eliminate repetitive work." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://techstyleventures.com" />
 
-  <title>TechStyle Ventures – Scalable Software Solutions</title>
+  <title>TechStyle Ventures — Agentic AI Solutions for Scaling Businesses</title>
 
-  <!-- Google Fonts -->
+  <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 
-  <!-- Favicon (inline SVG) -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%236c63ff'/><text y='46' x='10' font-size='42' font-family='sans-serif' fill='white'>T</text></svg>" />
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2308080A'/><path d='M9 10h14M16 10v12M11 22h10' stroke='%236E5BFF' stroke-width='2.5' stroke-linecap='round'/></svg>" />
+
+  <!-- Vercel Web Analytics -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
-  <!-- ==================== NAVIGATION ==================== -->
-  <nav id="main-nav" aria-label="Main navigation">
-    <a href="#hero" class="nav-logo" aria-label="TechStyle Ventures home">
-      <span class="logo-icon" aria-hidden="true">⚡</span>
-      TechStyle<span class="gradient-text">Ventures</span>
-    </a>
-
-    <ul class="nav-links" id="nav-links" role="menubar">
-      <li role="none"><a href="#services" role="menuitem">Services</a></li>
-      <li role="none"><a href="#about"    role="menuitem">About</a></li>
-      <li role="none"><a href="#process"  role="menuitem">Process</a></li>
-      <li role="none"><a href="#tech"     role="menuitem">Tech Stack</a></li>
-      <li role="none"><a href="#contact"  role="menuitem" class="nav-cta">Get Started</a></li>
-    </ul>
-
-    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-
-
-  <!-- ==================== HERO ==================== -->
-  <section id="hero" aria-label="Hero">
-    <canvas id="hero-canvas" aria-hidden="true"></canvas>
-
-    <!-- ambient glows -->
-    <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
-    <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
-
-    <div class="hero-content">
-      <div class="hero-badge">
-        <span class="dot" aria-hidden="true"></span>
-        Now accepting new projects
-      </div>
-
-      <h1 class="hero-title">
-        We Build<br />
-        <span class="gradient-text" id="typewriter-text">End-to-End Software Solutions</span><span class="typewriter-cursor" aria-hidden="true"></span>
-      </h1>
-
-      <p class="hero-sub">
-        TechStyle Ventures delivers scalable, high-performance software that powers modern businesses —
-        from nimble startups to global enterprises.
-      </p>
-
-      <div class="hero-actions">
-        <a href="#contact" class="btn-primary">
-          <span>Start Your Project</span>
-          <span aria-hidden="true">→</span>
-        </a>
-        <a href="#services" class="btn-outline">
-          <span aria-hidden="true">▶</span>
-          Explore Services
-        </a>
-      </div>
-
-      <div class="hero-stats" aria-label="Key metrics">
-        <div class="hero-stat">
-          <span class="num gradient-text" data-count="200" data-suffix="+" aria-label="200+ projects delivered">0+</span>
-          <span class="lbl">Projects Delivered</span>
-        </div>
-        <div class="hero-stat">
-          <span class="num gradient-text-2" data-count="98" data-suffix="%" aria-label="98% client satisfaction">0%</span>
-          <span class="lbl">Client Satisfaction</span>
-        </div>
-        <div class="hero-stat">
-          <span class="num gradient-text" data-count="12" data-suffix="+" aria-label="12+ years experience">0+</span>
-          <span class="lbl">Years Experience</span>
-        </div>
-        <div class="hero-stat">
-          <span class="num gradient-text-2" data-count="50" data-suffix="+" aria-label="50+ expert team members">0+</span>
-          <span class="lbl">Expert Team</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="scroll-indicator" aria-hidden="true">
-      <div class="arrow"></div>
-    </div>
-  </section>
-
-
-  <!-- ==================== MARQUEE LOGOS ==================== -->
-  <div id="logos" aria-label="Trusted by leading companies">
-    <div class="marquee-wrap" aria-hidden="true">
-      <!-- First copy -->
-      <div class="marquee-item"><span class="mi-icon">🌐</span> Web Development</div>
-      <div class="marquee-item"><span class="mi-icon">📱</span> Mobile Apps</div>
-      <div class="marquee-item"><span class="mi-icon">☁️</span> Cloud Infrastructure</div>
-      <div class="marquee-item"><span class="mi-icon">🤖</span> AI &amp; Machine Learning</div>
-      <div class="marquee-item"><span class="mi-icon">🔐</span> Cybersecurity</div>
-      <div class="marquee-item"><span class="mi-icon">📊</span> Data Analytics</div>
-      <div class="marquee-item"><span class="mi-icon">🚀</span> DevOps &amp; CI/CD</div>
-      <div class="marquee-item"><span class="mi-icon">🎨</span> UI / UX Design</div>
-      <div class="marquee-item"><span class="mi-icon">🔗</span> API Integration</div>
-      <div class="marquee-item"><span class="mi-icon">⚙️</span> Automation</div>
-      <!-- Duplicate for seamless loop -->
-      <div class="marquee-item"><span class="mi-icon">🌐</span> Web Development</div>
-      <div class="marquee-item"><span class="mi-icon">📱</span> Mobile Apps</div>
-      <div class="marquee-item"><span class="mi-icon">☁️</span> Cloud Infrastructure</div>
-      <div class="marquee-item"><span class="mi-icon">🤖</span> AI &amp; Machine Learning</div>
-      <div class="marquee-item"><span class="mi-icon">🔐</span> Cybersecurity</div>
-      <div class="marquee-item"><span class="mi-icon">📊</span> Data Analytics</div>
-      <div class="marquee-item"><span class="mi-icon">🚀</span> DevOps &amp; CI/CD</div>
-      <div class="marquee-item"><span class="mi-icon">🎨</span> UI / UX Design</div>
-      <div class="marquee-item"><span class="mi-icon">🔗</span> API Integration</div>
-      <div class="marquee-item"><span class="mi-icon">⚙️</span> Automation</div>
-    </div>
-  </div>
-
-
-  <!-- ==================== SERVICES ==================== -->
-  <section id="services">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">What We Do</span>
-        <h2 class="section-title">Comprehensive <span class="gradient-text">Software Services</span></h2>
-        <p class="section-sub">From ideation to deployment and beyond — we handle every layer of your technology stack.</p>
-      </div>
-
-      <div class="services-grid stagger">
-
-        <article class="service-card reveal" style="--card-gradient:linear-gradient(135deg,rgba(108,99,255,.1),rgba(139,92,246,.05))">
-          <div class="service-icon" style="background:linear-gradient(135deg,rgba(108,99,255,.2),rgba(139,92,246,.1))">🌐</div>
-          <h3>Web Development</h3>
-          <p>High-performance web applications built with modern frameworks. Responsive, accessible, and optimised for speed.</p>
-          <a href="#contact" class="service-link">Get a quote →</a>
-        </article>
-
-        <article class="service-card reveal" style="--card-gradient:linear-gradient(135deg,rgba(255,101,132,.1),rgba(255,101,132,.05))">
-          <div class="service-icon" style="background:linear-gradient(135deg,rgba(255,101,132,.2),rgba(255,101,132,.08))">📱</div>
-          <h3>Mobile Applications</h3>
-          <p>Native and cross-platform iOS &amp; Android apps that deliver seamless experiences on every device.</p>
-          <a href="#contact" class="service-link">Get a quote →</a>
-        </article>
-
-        <article class="service-card reveal" style="--card-gradient:linear-gradient(135deg,rgba(67,233,123,.1),rgba(56,249,215,.05))">
-          <div class="service-icon" style="background:linear-gradient(135deg,rgba(67,233,123,.2),rgba(56,249,215,.08))">☁️</div>
-          <h3>Cloud &amp; DevOps</h3>
-          <p>Scalable cloud infrastructure on AWS, GCP, and Azure. Automated CI/CD pipelines and container orchestration.</p>
-          <a href="#contact" class="service-link">Get a quote →</a>
-        </article>
-
-        <article class="service-card reveal" style="--card-gradient:linear-gradient(135deg,rgba(251,191,36,.1),rgba(251,191,36,.05))">
-          <div class="service-icon" style="background:linear-gradient(135deg,rgba(251,191,36,.2),rgba(251,191,36,.08))">🤖</div>
-          <h3>AI &amp; Machine Learning</h3>
-          <p>Intelligent solutions — from recommendation engines and NLP to computer vision and predictive analytics.</p>
-          <a href="#contact" class="service-link">Get a quote →</a>
-        </article>
-
-        <article class="service-card reveal" style="--card-gradient:linear-gradient(135deg,rgba(236,72,153,.1),rgba(236,72,153,.05))">
-          <div class="service-icon" style="background:linear-gradient(135deg,rgba(236,72,153,.2),rgba(236,72,153,.08))">🔐</div>
-          <h3>Cybersecurity</h3>
-          <p>End-to-end security audits, penetration testing, compliance readiness, and proactive threat monitoring.</p>
-          <a href="#contact" class="service-link">Get a quote →</a>
-        </article>
-
-        <article class="service-card reveal" style="--card-gradient:linear-gradient(135deg,rgba(20,184,166,.1),rgba(20,184,166,.05))">
-          <div class="service-icon" style="background:linear-gradient(135deg,rgba(20,184,166,.2),rgba(20,184,166,.08))">📊</div>
-          <h3>Data &amp; Analytics</h3>
-          <p>Turn raw data into actionable insights. Custom dashboards, ETL pipelines, data warehousing, and BI tooling.</p>
-          <a href="#contact" class="service-link">Get a quote →</a>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ==================== ABOUT ==================== -->
-  <section id="about">
-    <div class="container">
-      <div class="about-grid">
-        <!-- Visual -->
-        <div class="about-visual reveal">
-          <div class="about-card-stack">
-            <div class="about-img-card main" aria-hidden="true">💡</div>
-            <div class="about-img-card secondary" aria-hidden="true">🚀</div>
-            <div class="about-badge-float" role="status">
-              <span class="badge-dot" aria-hidden="true"></span>
-              Live projects: 24
-            </div>
-          </div>
-        </div>
-
-        <!-- Text -->
-        <div class="about-text reveal">
-          <span class="section-tag">About Us</span>
-          <h2>Building Tomorrow's <span class="gradient-text">Technology</span> Today</h2>
-          <p>TechStyle Ventures is a full-service technology partner helping businesses of every size compete and grow in the digital era. We believe great software is the intersection of elegant engineering and intuitive design.</p>
-          <p>Our distributed team of engineers, designers, and strategists has shipped products used by millions of people across 40+ countries.</p>
-
-          <div class="about-pillars">
-            <div class="pillar">
-              <span class="pillar-icon" aria-hidden="true">⚡</span>
-              <div>
-                <h4>Speed to Market</h4>
-                <p>Rapid iteration without cutting corners.</p>
-              </div>
-            </div>
-            <div class="pillar">
-              <span class="pillar-icon" aria-hidden="true">🎯</span>
-              <div>
-                <h4>Business Alignment</h4>
-                <p>Tech decisions rooted in real ROI.</p>
-              </div>
-            </div>
-            <div class="pillar">
-              <span class="pillar-icon" aria-hidden="true">🔒</span>
-              <div>
-                <h4>Security-First</h4>
-                <p>Enterprise-grade security by default.</p>
-              </div>
-            </div>
-            <div class="pillar">
-              <span class="pillar-icon" aria-hidden="true">📈</span>
-              <div>
-                <h4>Infinite Scale</h4>
-                <p>Architecture that grows with you.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ==================== STATS ==================== -->
-  <section id="stats" aria-label="Company statistics">
-    <div class="stats-grid">
-      <div class="stat-item reveal">
-        <div class="stat-num" data-count="200" data-suffix="+">0+</div>
-        <div class="stat-label">Projects Delivered</div>
-      </div>
-      <div class="stat-item reveal">
-        <div class="stat-num" data-count="40" data-suffix="+">0+</div>
-        <div class="stat-label">Countries Served</div>
-      </div>
-      <div class="stat-item reveal">
-        <div class="stat-num" data-count="98" data-suffix="%">0%</div>
-        <div class="stat-label">Client Satisfaction</div>
-      </div>
-      <div class="stat-item reveal">
-        <div class="stat-num" data-count="12" data-suffix="yrs">0yrs</div>
-        <div class="stat-label">Industry Experience</div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ==================== PROCESS ==================== -->
-  <section id="process">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">How We Work</span>
-        <h2 class="section-title">Our <span class="gradient-text">Proven Process</span></h2>
-        <p class="section-sub">A transparent, collaborative workflow designed to deliver exceptional results on time and on budget.</p>
-      </div>
-
-      <div class="process-steps">
-
-        <div class="process-step reveal">
-          <div class="step-num" aria-hidden="true">01</div>
-          <div class="step-body">
-            <h3>Discovery &amp; Strategy</h3>
-            <p>We start by understanding your business goals, target users, technical constraints, and competitive landscape. This phase produces a clear product brief, technical architecture outline, and a realistic roadmap.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal">
-          <div class="step-num" aria-hidden="true">02</div>
-          <div class="step-body">
-            <h3>Design &amp; Prototyping</h3>
-            <p>Our UX/UI team creates wireframes, interactive prototypes, and full-fidelity designs that are tested with real users before a single line of production code is written.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal">
-          <div class="step-num" aria-hidden="true">03</div>
-          <div class="step-body">
-            <h3>Agile Development</h3>
-            <p>Two-week sprints with daily updates, a live staging environment, and continuous deployment. You get visibility into every commit and can provide feedback at any time.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal">
-          <div class="step-num" aria-hidden="true">04</div>
-          <div class="step-body">
-            <h3>QA &amp; Security Testing</h3>
-            <p>Automated unit, integration, and end-to-end test suites — plus manual exploratory testing and security audits before every major release.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal">
-          <div class="step-num" aria-hidden="true">05</div>
-          <div class="step-body">
-            <h3>Launch &amp; Scale</h3>
-            <p>Zero-downtime deployments on your preferred cloud. Post-launch we monitor performance, iterate based on user data, and scale infrastructure to match growth.</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ==================== TECH STACK ==================== -->
-  <section id="tech">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Technology</span>
-        <h2 class="section-title">Our <span class="gradient-text">Tech Stack</span></h2>
-        <p class="section-sub">We choose the right tool for every job, working with battle-tested technologies and the latest innovations.</p>
-      </div>
-
-      <div class="tech-grid stagger">
-        <div class="tech-item reveal"><span class="ti-icon">⚛️</span><span class="ti-name">React</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">▲</span><span class="ti-name">Next.js</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">🟦</span><span class="ti-name">TypeScript</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">🟩</span><span class="ti-name">Node.js</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">🐍</span><span class="ti-name">Python</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">🐹</span><span class="ti-name">Go</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">🍃</span><span class="ti-name">MongoDB</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">🐘</span><span class="ti-name">PostgreSQL</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">🔴</span><span class="ti-name">Redis</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">🐳</span><span class="ti-name">Docker</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">☸️</span><span class="ti-name">Kubernetes</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">🟠</span><span class="ti-name">AWS</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">🔵</span><span class="ti-name">Azure</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">🌩️</span><span class="ti-name">GCP</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">🧠</span><span class="ti-name">TensorFlow</span></div>
-        <div class="tech-item reveal"><span class="ti-icon">📱</span><span class="ti-name">React Native</span></div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ==================== TESTIMONIALS ==================== -->
-  <section id="testimonials">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Client Stories</span>
-        <h2 class="section-title">What Our <span class="gradient-text">Clients Say</span></h2>
-        <p class="section-sub">We measure our success by the growth of our clients.</p>
-      </div>
-
-      <div class="testimonials-grid stagger">
-
-        <div class="testimonial-card reveal">
-          <div class="stars" aria-label="5 stars">★★★★★</div>
-          <blockquote>TechStyle Ventures transformed our legacy platform into a modern, cloud-native application that processes 10x more transactions with half the infrastructure cost. Simply exceptional work.</blockquote>
-          <div class="reviewer">
-            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#6c63ff,#8b5cf6)" aria-hidden="true">S</div>
-            <div>
-              <div class="reviewer-name">Sarah Mitchell</div>
-              <div class="reviewer-title">CTO, FinTech Corp</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card reveal">
-          <div class="stars" aria-label="5 stars">★★★★★</div>
-          <blockquote>From day one, the team understood our vision. They delivered our e-commerce platform ahead of schedule and it scaled flawlessly from launch day one — handling 50,000 concurrent users.</blockquote>
-          <div class="reviewer">
-            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#ff6584,#ec4899)" aria-hidden="true">J</div>
-            <div>
-              <div class="reviewer-name">James Okafor</div>
-              <div class="reviewer-title">Founder, RetailX</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card reveal">
-          <div class="stars" aria-label="5 stars">★★★★★</div>
-          <blockquote>The AI recommendation engine TechStyle built increased our user engagement by 340% and average order value by 28%. Best technology investment we've ever made.</blockquote>
-          <div class="reviewer">
-            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#43e97b,#14b8a6)" aria-hidden="true">A</div>
-            <div>
-              <div class="reviewer-name">Anika Sharma</div>
-              <div class="reviewer-title">VP Product, GrowthLabs</div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ==================== CTA BANNER ==================== -->
-  <section id="cta" aria-label="Call to action">
-    <div class="container">
-      <span class="section-tag reveal">Ready to Start?</span>
-      <h2 class="reveal">Let's Build Something <span class="gradient-text">Extraordinary</span></h2>
-      <p class="reveal">Whether you have a fully-formed idea or just a problem to solve, we're ready to turn it into reality.</p>
-      <a href="#contact" class="btn-primary reveal">
-        <span>Schedule a Free Consultation</span>
-        <span aria-hidden="true">→</span>
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header id="top-header">
+    <nav class="nav-container" aria-label="Main Navigation">
+      <a href="#hero" class="brand-logo" aria-label="TechStyle Ventures Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="6" fill="#141419" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+            <circle cx="8" cy="8" r="2" fill="#6E5BFF"/>
+            <circle cx="16" cy="8" r="2" fill="#00A6FF"/>
+            <circle cx="12" cy="16" r="2.5" fill="#FFFFFF"/>
+            <path d="M8 8L12 16L16 8" stroke="#6E5BFF" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">TechStyle <span class="brand-sub">Ventures</span></span>
       </a>
-    </div>
-  </section>
 
+      <div class="nav-links-wrap" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-agentic">Why Agentic AI</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#case-studies">Case Studies</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+        </ul>
 
-  <!-- ==================== CONTACT ==================== -->
-  <section id="contact">
-    <div class="container">
-      <div class="contact-grid">
-
-        <!-- Info -->
-        <div class="contact-info reveal">
-          <span class="section-tag">Contact Us</span>
-          <h2>Let's Start a <span class="gradient-text">Conversation</span></h2>
-          <p>Tell us about your project and we'll get back to you within one business day with a tailored proposal.</p>
-
-          <div class="contact-items">
-            <div class="contact-item">
-              <div class="ci-icon" aria-hidden="true">📧</div>
-              <div>
-                <div class="ci-label">Email</div>
-                <div class="ci-value">techstyleventures@gmail.com</div>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="ci-icon" aria-hidden="true">📞</div>
-              <div>
-                <div class="ci-label">Phone</div>
-                <div class="ci-value">+91 8930790652</div>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="ci-icon" aria-hidden="true">📍</div>
-              <div>
-                <div class="ci-label">Headquarters</div>
-                <div class="ci-value">Chandigarh — India</div>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="ci-icon" aria-hidden="true">⏰</div>
-              <div>
-                <div class="ci-label">Response Time</div>
-                <div class="ci-value">Within 1 Business Day</div>
-              </div>
-            </div>
-          </div>
+        <div class="nav-actions">
+          <button type="button" class="btn btn-secondary btn-sm open-booking-btn">Book Call</button>
+          <a href="#contact" class="btn btn-primary btn-sm">Get Started</a>
         </div>
-
-        <!-- Form -->
-        <div class="reveal">
-          <form id="contact-form" class="contact-form" novalidate aria-label="Contact form">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="cf-name">Full Name <span aria-hidden="true">*</span></label>
-                <input type="text" id="cf-name" name="name" placeholder="Jane Smith" required autocomplete="name" />
-              </div>
-              <div class="form-group">
-                <label for="cf-email">Email Address <span aria-hidden="true">*</span></label>
-                <input type="email" id="cf-email" name="email" placeholder="jane@company.com" required autocomplete="email" />
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="cf-company">Company</label>
-                <input type="text" id="cf-company" name="company" placeholder="Acme Corp" autocomplete="organization" />
-              </div>
-              <div class="form-group">
-                <label for="cf-service">Service Needed</label>
-                <select id="cf-service" name="service">
-                  <option value="">Select a service…</option>
-                  <option>Web Development</option>
-                  <option>Mobile Application</option>
-                  <option>Cloud &amp; DevOps</option>
-                  <option>AI &amp; Machine Learning</option>
-                  <option>Cybersecurity</option>
-                  <option>Data &amp; Analytics</option>
-                  <option>Other</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="cf-budget">Estimated Budget</label>
-              <select id="cf-budget" name="budget">
-                <option value="">Select a range…</option>
-                <option>Under $10,000</option>
-                <option>$10,000 – $50,000</option>
-                <option>$50,000 – $150,000</option>
-                <option>$150,000 – $500,000</option>
-                <option>$500,000+</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="cf-message">Project Details <span aria-hidden="true">*</span></label>
-              <textarea id="cf-message" name="message" placeholder="Tell us about your project, goals, timeline…" required></textarea>
-            </div>
-
-            <button type="submit" class="btn-primary form-submit">
-              <span>Send Message →</span>
-            </button>
-          </form>
-        </div>
-
       </div>
-    </div>
-  </section>
 
+      <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
 
-  <!-- ==================== FOOTER ==================== -->
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
+  <main>
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        
+        <!-- Left: Value Prop -->
+        <div class="hero-copy">
+          <div class="badge-pill">
+            <span class="status-dot"></span>
+            Enterprise Agentic AI Consultancy
+          </div>
 
-        <!-- Brand -->
-        <div class="footer-brand">
-          <a href="#hero" class="nav-logo" aria-label="TechStyle Ventures home">
-            <span class="logo-icon" aria-hidden="true">⚡</span>
-            TechStyle<span class="gradient-text">Ventures</span>
-          </a>
-          <p>Scalable end-to-end software solutions for every business need. We turn your boldest ideas into production-ready products.</p>
-          <div class="social-links" aria-label="Social media links">
-            <a href="https://twitter.com" class="social-link" aria-label="Twitter" target="_blank" rel="noopener noreferrer">𝕏</a>
-            <a href="https://linkedin.com" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">in</a>
-            <a href="https://github.com" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 5.4 18.3 5.7 18.3 5.7c.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.2 5.7.4.3.8 1 .8 2v3c0 .4.2.7.8.6C20.2 21.4 23.5 17.1 23.5 12 23.5 5.7 18.3.5 12 .5z"/></svg>
+          <h1 class="hero-headline">
+            Agentic AI Solutions for Businesses That Want to Scale
+          </h1>
+
+          <p class="hero-subheading">
+            We design autonomous AI agents, intelligent workflows, and custom AI applications that eliminate repetitive work and accelerate business growth.
+          </p>
+
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-primary btn-lg open-booking-btn">
+              <span>Book Discovery Call</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <a href="#case-studies" class="btn btn-ghost btn-lg">
+              <span>View Case Studies</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17l9.2-9.2M17 17V8H8"/></svg>
             </a>
           </div>
+
+          <div class="hero-micro-metrics">
+            <div class="micro-item">
+              <span class="micro-bold">Autonomous</span>
+              <span class="micro-sub">Multi-agent execution</span>
+            </div>
+            <div class="micro-divider"></div>
+            <div class="micro-item">
+              <span class="micro-bold">Enterprise Ready</span>
+              <span class="micro-sub">LLMs, RAG, MCP & APIs</span>
+            </div>
+            <div class="micro-divider"></div>
+            <div class="micro-item">
+              <span class="micro-bold">Weeks, Not Quarters</span>
+              <span class="micro-sub">Production deployment</span>
+            </div>
+          </div>
         </div>
 
-        <!-- Services -->
-        <div class="footer-col">
-          <h4>Services</h4>
-          <ul>
-            <li><a href="#services">Web Development</a></li>
-            <li><a href="#services">Mobile Apps</a></li>
-            <li><a href="#services">Cloud &amp; DevOps</a></li>
-            <li><a href="#services">AI &amp; ML</a></li>
-            <li><a href="#services">Cybersecurity</a></li>
-            <li><a href="#services">Data Analytics</a></li>
+        <!-- Right: Elegant Agent Coordination Visualization -->
+        <div class="hero-visual" aria-label="Agent Coordination System Architecture">
+          <div class="agent-canvas-card">
+            <div class="card-top-bar">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="orchestrator-label">TechStyle Multi-Agent Orchestrator</span>
+              <span class="telemetry-badge"><span class="pulse-green"></span> Live Execution</span>
+            </div>
+
+            <div class="network-diagram-wrap">
+              <!-- Central Orchestrator -->
+              <div class="agent-node orchestrator-node" id="node-orchestrator">
+                <div class="node-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+                </div>
+                <div class="node-meta">
+                  <span class="node-role">Orchestrator Agent</span>
+                  <span class="node-status">Task Decomposition & Routing</span>
+                </div>
+              </div>
+
+              <!-- Connecting SVG Lines -->
+              <svg class="network-connections" viewBox="0 0 460 280" fill="none" preserveAspectRatio="none">
+                <path d="M 230 75 L 85 180" class="conn-line" id="line-1"/>
+                <path d="M 230 75 L 230 180" class="conn-line" id="line-2"/>
+                <path d="M 230 75 L 375 180" class="conn-line" id="line-3"/>
+              </svg>
+
+              <!-- Agent Workers -->
+              <div class="worker-nodes-row">
+                <div class="agent-node worker-node" id="node-ops">
+                  <div class="node-header">
+                    <span class="agent-dot active"></span>
+                    <span class="agent-id">AGENT-01</span>
+                  </div>
+                  <div class="node-name">Operations Agent</div>
+                  <div class="node-task" id="task-ops">Syncing CRM & Dispatch</div>
+                </div>
+
+                <div class="agent-node worker-node" id="node-rag">
+                  <div class="node-header">
+                    <span class="agent-dot active"></span>
+                    <span class="agent-id">AGENT-02</span>
+                  </div>
+                  <div class="node-name">RAG Knowledge Agent</div>
+                  <div class="node-task" id="task-rag">Retrieving Policy Docs</div>
+                </div>
+
+                <div class="agent-node worker-node" id="node-voice">
+                  <div class="node-header">
+                    <span class="agent-dot active"></span>
+                    <span class="agent-id">AGENT-03</span>
+                  </div>
+                  <div class="node-name">Voice & Conversational</div>
+                  <div class="node-task" id="task-voice">Handling Patient Intake</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Real-time Agent Log Stream -->
+            <div class="agent-telemetry-feed">
+              <div class="feed-header">
+                <span>EVENT TELEMETRY</span>
+                <span id="telemetry-time">Active now</span>
+              </div>
+              <div class="log-entry" id="log-stream">
+                <span class="log-tag">TASK DISPATCH</span>
+                <span class="log-msg">Orchestrator verified context across 3 specialized agents. Zero human intervention needed.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== 2. TRUST / PEDIGREE ==================== -->
+    <section class="trust-section">
+      <div class="container">
+        <p class="trust-headline">
+          Built by engineers from elite institutions and world-class product companies
+        </p>
+
+        <!-- Tasteful, minimalist logos/placeholders -->
+        <div class="pedigree-row" aria-label="Institutions and past product company experience">
+          <div class="pedigree-item">
+            <span class="pedigree-symbol">IIT</span>
+            <span class="pedigree-label">Indian Institute of Technology</span>
+          </div>
+          <div class="pedigree-divider"></div>
+          <div class="pedigree-item">
+            <span class="pedigree-symbol">CMU</span>
+            <span class="pedigree-label">Carnegie Mellon</span>
+          </div>
+          <div class="pedigree-divider"></div>
+          <div class="pedigree-item">
+            <span class="pedigree-symbol">ebay</span>
+            <span class="pedigree-label">eBay</span>
+          </div>
+          <div class="pedigree-divider"></div>
+          <div class="pedigree-item">
+            <span class="pedigree-symbol">wayfair</span>
+            <span class="pedigree-label">Wayfair</span>
+          </div>
+          <div class="pedigree-divider"></div>
+          <div class="pedigree-item">
+            <span class="pedigree-symbol">amazon</span>
+            <span class="pedigree-label">Amazon</span>
+          </div>
+        </div>
+
+        <p class="trust-statement">
+          Our team brings experience building products used by millions of users across global technology companies.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SERVICES (6 PREMIUM CARDS) ==================== -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Services & Capabilities</span>
+          <h2 class="section-heading">Engineered for autonomous operational impact</h2>
+          <p class="section-description">
+            We build production-grade agentic systems combining deep product engineering, resilient architectures, and state-of-the-art foundation models.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          
+          <!-- Card 1 -->
+          <article class="service-card">
+            <div class="service-icon-box">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1"/></svg>
+            </div>
+            <h3 class="service-title">Agentic AI Systems</h3>
+            <p class="service-body">
+              Autonomous AI employees for support, operations, and internal workflows. Agents reason, use tools, and make decisions without requiring constant human prompts.
+            </p>
+            <div class="service-tags">
+              <span>Autonomous Reasoning</span>
+              <span>Tool Use</span>
+              <span>Self-Correction</span>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="service-card">
+            <div class="service-icon-box">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3 class="service-title">AI Workflow Automation</h3>
+            <p class="service-body">
+              Replace repetitive manual processes with intelligent automation. Connect disparate CRMs, ERPs, and databases into frictionless self-operating pipelines.
+            </p>
+            <div class="service-tags">
+              <span>Process Elimination</span>
+              <span>API Integration</span>
+              <span>Data Extraction</span>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="service-card">
+            <div class="service-icon-box">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <h3 class="service-title">Custom AI Applications</h3>
+            <p class="service-body">
+              Build web applications powered by LLMs, RAG, and modern AI architecture. High-throughput user experiences built with low-latency vector indexes and caching.
+            </p>
+            <div class="service-tags">
+              <span>Advanced RAG</span>
+              <span>Vector Search</span>
+              <span>Full-Stack Web</span>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="service-card">
+            <div class="service-icon-box">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <h3 class="service-title">Voice &amp; WhatsApp AI</h3>
+            <p class="service-body">
+              Customer support, appointment booking, and conversational assistants. Low latency voice models and multi-turn messaging that resolve inquiries end-to-end.
+            </p>
+            <div class="service-tags">
+              <span>Voice Agents</span>
+              <span>WhatsApp Business API</span>
+              <span>Scheduling</span>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="service-card">
+            <div class="service-icon-box">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            </div>
+            <h3 class="service-title">Multi-Agent Platforms</h3>
+            <p class="service-body">
+              Coordinating specialized AI agents that collaborate to solve complex business tasks. Dynamic task delegation, consensus validation, and state reconciliation.
+            </p>
+            <div class="service-tags">
+              <span>Swarm Orchestration</span>
+              <span>State Machines</span>
+              <span>Audit Logs</span>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="service-card">
+            <div class="service-icon-box">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 class="service-title">Rapid MVP Development</h3>
+            <p class="service-body">
+              Launch AI products in weeks using modern low-code and full-stack engineering. Validate product-market fit fast with production-grade architecture ready to scale.
+            </p>
+            <div class="service-tags">
+              <span>Production in 3-4 Weeks</span>
+              <span>Scalable Infra</span>
+              <span>Fast Iteration</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. WHY AGENTIC AI (COMPARISON TABLE) ==================== -->
+    <section id="why-agentic" class="section bg-subtle">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">The Architectural Shift</span>
+          <h2 class="section-heading">Traditional Software vs. Agentic AI</h2>
+          <p class="section-description">
+            Traditional software forces humans to bridge every gap. Agentic systems reason across context, execute tasks autonomously, and continuously adapt.
+          </p>
+        </div>
+
+        <div class="comparison-card">
+          <div class="comparison-table-wrap">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th class="dimension-col">Capability Dimension</th>
+                  <th class="traditional-col">
+                    <div class="col-head">
+                      <span class="indicator-badge gray">Legacy Paradigm</span>
+                      Traditional Software
+                    </div>
+                  </th>
+                  <th class="agentic-col">
+                    <div class="col-head">
+                      <span class="indicator-badge blue">TechStyle Solution</span>
+                      Agentic AI
+                    </div>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="dim-title">Workflow Execution</td>
+                  <td class="trad-cell">
+                    <div class="cell-content">
+                      <span class="cross-icon" aria-hidden="true">✕</span>
+                      <div>
+                        <strong>Static workflows</strong>
+                        <p>Brittle rule engines that break when edge cases or unstructured data occur.</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="agentic-cell">
+                    <div class="cell-content">
+                      <span class="check-icon" aria-hidden="true">✓</span>
+                      <div>
+                        <strong>Autonomous decision making</strong>
+                        <p>Evaluates ambiguous inputs, resolves edge cases, and determines optimal execution paths.</p>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="dim-title">Task Ownership</td>
+                  <td class="trad-cell">
+                    <div class="cell-content">
+                      <span class="cross-icon" aria-hidden="true">✕</span>
+                      <div>
+                        <strong>Human-driven execution</strong>
+                        <p>Humans click buttons, transcribe data, and manually carry tasks across systems.</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="agentic-cell">
+                    <div class="cell-content">
+                      <span class="check-icon" aria-hidden="true">✓</span>
+                      <div>
+                        <strong>AI executes tasks</strong>
+                        <p>Agents log in, trigger APIs, query databases, and complete end-to-end deliverables.</p>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="dim-title">System Collaboration</td>
+                  <td class="trad-cell">
+                    <div class="cell-content">
+                      <span class="cross-icon" aria-hidden="true">✕</span>
+                      <div>
+                        <strong>Manual coordination</strong>
+                        <p>Teams spend hours in meetings, Slack messages, and email threads handing off tasks.</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="agentic-cell">
+                    <div class="cell-content">
+                      <span class="check-icon" aria-hidden="true">✓</span>
+                      <div>
+                        <strong>Multiple agents collaborate</strong>
+                        <p>Specialized sub-agents coordinate, review outputs, and cross-validate complex work.</p>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="dim-title">System Learning &amp; Evolution</td>
+                  <td class="trad-cell">
+                    <div class="cell-content">
+                      <span class="cross-icon" aria-hidden="true">✕</span>
+                      <div>
+                        <strong>Limited adaptability</strong>
+                        <p>Requires costly engineering sprints and custom code updates for any process change.</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="agentic-cell">
+                    <div class="cell-content">
+                      <span class="check-icon" aria-hidden="true">✓</span>
+                      <div>
+                        <strong>Continuously improves with context</strong>
+                        <p>Incorporates institutional knowledge, feedback loops, and RAG updates in real-time.</p>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. INDUSTRIES ==================== -->
+    <section id="industries" class="section">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Target Sectors</span>
+          <h2 class="section-heading">Designed for operational complexity</h2>
+          <p class="section-description">
+            We tailor autonomous architectures to solve specific bottleneck workflows across high-value industries.
+          </p>
+        </div>
+
+        <div class="industries-grid">
+          
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3 class="industry-name">Healthcare &amp; Clinics</h3>
+            <p class="industry-desc">Streamline patient intake, clinical appointment scheduling, and administrative paperwork.</p>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
+            </div>
+            <h3 class="industry-name">Manufacturing</h3>
+            <p class="industry-desc">Automate predictive maintenance alerts, supplier tracking, and shift management.</p>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <h3 class="industry-name">Logistics &amp; Operations</h3>
+            <p class="industry-desc">Coordinate freight dispatch, real-time route exceptions, and warehouse inventory workflows.</p>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </div>
+            <h3 class="industry-name">Retail &amp; Commerce</h3>
+            <p class="industry-desc">Power autonomous customer returns, multi-channel product queries, and inventory restocking.</p>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 class="industry-name">SaaS Startups</h3>
+            <p class="industry-desc">Embed in-app intelligence, triage customer success tickets, and automate onboarding flows.</p>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3 class="industry-name">Finance &amp; Services</h3>
+            <p class="industry-desc">Reconcile invoices, detect compliance anomalies, and automate audit document preparation.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. DELIVERY PROCESS ==================== -->
+    <section id="process" class="section bg-subtle">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Methodology</span>
+          <h2 class="section-heading">Five-Step Delivery Process</h2>
+          <p class="section-description">
+            A disciplined, transparent engineering pipeline from operational audit to production deployment.
+          </p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-track"></div>
+          
+          <div class="timeline-steps">
+            
+            <div class="timeline-step">
+              <div class="step-badge">01</div>
+              <div class="step-content">
+                <h3 class="step-title">Discovery</h3>
+                <p class="step-desc">Audit your operational bottlenecks, quantify manual overhead, and identify high-leverage agentic opportunities.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step">
+              <div class="step-badge">02</div>
+              <div class="step-content">
+                <h3 class="step-title">Process Mapping</h3>
+                <p class="step-desc">Document every decision gate, API connection, tool dependency, and required human-in-the-loop fallback.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step">
+              <div class="step-badge">03</div>
+              <div class="step-content">
+                <h3 class="step-title">AI Architecture</h3>
+                <p class="step-desc">Design the multi-agent graph, model selection (Claude, GPT, specialized fine-tunes), vector search, and MCP interfaces.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step">
+              <div class="step-badge">04</div>
+              <div class="step-content">
+                <h3 class="step-title">Build &amp; Integrate</h3>
+                <p class="step-desc">Develop agents with robust tool execution, automated regression benchmarks, and bi-directional system sync.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step">
+              <div class="step-badge">05</div>
+              <div class="step-content">
+                <h3 class="step-title">Deploy &amp; Optimize</h3>
+                <p class="step-desc">Roll out in staged phases with real-time telemetry, latency monitoring, cost tracking, and prompt optimization.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. FEATURED CASE STUDIES ==================== -->
+    <section id="case-studies" class="section">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Proven Architectures</span>
+          <h2 class="section-heading">Featured Implementations</h2>
+          <p class="section-description">
+            Representative agentic solutions engineered to eliminate manual overhead. Clearly marked as illustrative of client patterns.
+          </p>
+        </div>
+
+        <div class="case-studies-grid">
+          
+          <article class="case-card">
+            <div class="case-badge-row">
+              <span class="case-pill">Healthcare</span>
+              <span class="illustrative-pill">Illustrative Case Study</span>
+            </div>
+            <h3 class="case-title">Healthcare Operations Agent</h3>
+            <p class="case-summary">
+              Reduced appointment handling workload through WhatsApp AI and automated patient workflows.
+            </p>
+            <div class="case-details">
+              <div class="case-detail-item">
+                <span class="detail-label">Challenge</span>
+                <span class="detail-val">Front-desk staff consumed by repetitive re-scheduling, insurance verification, and intake forms.</span>
+              </div>
+              <div class="case-detail-item">
+                <span class="detail-label">Architecture</span>
+                <span class="detail-val">Multi-turn WhatsApp conversational agent hooked to EHR calendar and OCR insurance parser.</span>
+              </div>
+              <div class="case-detail-item">
+                <span class="detail-label">Outcome</span>
+                <span class="detail-val">Autonomous 24/7 patient booking with automated EHR synchronization and zero scheduling conflicts.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-badge-row">
+              <span class="case-pill">B2B SaaS</span>
+              <span class="illustrative-pill">Illustrative Case Study</span>
+            </div>
+            <h3 class="case-title">Sales Intelligence Agent</h3>
+            <p class="case-summary">
+              Automated lead qualification and CRM updates.
+            </p>
+            <div class="case-details">
+              <div class="case-detail-item">
+                <span class="detail-label">Challenge</span>
+                <span class="detail-val">Sales reps spent 12+ hours per week manually researching inbound leads and enriching CRM records.</span>
+              </div>
+              <div class="case-detail-item">
+                <span class="detail-label">Architecture</span>
+                <span class="detail-val">Autonomous research agent that scrapes company filings, verifies tech stack, and scores buying intent.</span>
+              </div>
+              <div class="case-detail-item">
+                <span class="detail-label">Outcome</span>
+                <span class="detail-val">Instantaneous CRM record enrichment and personalized executive briefing notes delivered prior to calls.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-badge-row">
+              <span class="case-pill">Enterprise</span>
+              <span class="illustrative-pill">Illustrative Case Study</span>
+            </div>
+            <h3 class="case-title">Internal Knowledge Copilot</h3>
+            <p class="case-summary">
+              Unified documentation search using RAG.
+            </p>
+            <div class="case-details">
+              <div class="case-detail-item">
+                <span class="detail-label">Challenge</span>
+                <span class="detail-val">Engineering and compliance teams losing hours searching across siloed Confluence, Notion, and Google Docs.</span>
+              </div>
+              <div class="case-detail-item">
+                <span class="detail-label">Architecture</span>
+                <span class="detail-val">Hybrid vector-lexical RAG pipeline with role-based access control, source citation, and auto-sync indexing.</span>
+              </div>
+              <div class="case-detail-item">
+                <span class="detail-label">Outcome</span>
+                <span class="detail-val">Sub-second factual answers backed by exact line citations, eliminating cross-department ticket delays.</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. WHY TECHSTYLE VENTURES ==================== -->
+    <section id="why-us" class="section bg-subtle">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Our Advantage</span>
+          <h2 class="section-heading">Why TechStyle Ventures</h2>
+          <p class="section-description">
+            We operate as an elite engineering partner, not a transactional software agency.
+          </p>
+        </div>
+
+        <div class="why-us-grid">
+          
+          <div class="why-card">
+            <div class="why-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="why-title">Elite Engineering</h3>
+            <p class="why-text">
+              Experience across global product companies. Our team has built, scaled, and maintained complex systems handling high traffic and stringent security requirements.
+            </p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <h3 class="why-title">AI Native</h3>
+            <p class="why-text">
+              Built around LLMs, agents, RAG, MCP, and intelligent automation. We don't retrofit legacy software with superficial chat wrappers—we build autonomous foundations.
+            </p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><line x1="12" y1="18" x2="12" y2="20"/><line x1="12" y1="4" x2="12" y2="6"/></svg>
+            </div>
+            <h3 class="why-title">Business First</h3>
+            <p class="why-text">
+              We solve operational problems—not just build software. Every agent we deploy is tied to measurable labor-hour reductions, operational efficiency, and revenue acceleration.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. CTA ==================== -->
+    <section id="cta" class="section cta-section">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-content">
+            <h2 class="cta-headline">Ready to build your first AI workforce?</h2>
+            <p class="cta-sub">
+              Book a free 30-minute strategy session to identify high-impact automation opportunities.
+            </p>
+            <div class="cta-actions">
+              <button type="button" class="btn btn-primary btn-lg open-booking-btn">
+                <span>Schedule a Call</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+            <p class="cta-reassurance">No commitment required. Confidential operational review.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT FORM SECTION ==================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-grid">
+          
+          <div class="contact-info">
+            <span class="eyebrow">Get in Touch</span>
+            <h2 class="contact-headline">Tell us about your operational bottleneck</h2>
+            <p class="contact-sub">
+              Our principal engineers will review your requirements and provide an architectural blueprint within 24 hours.
+            </p>
+
+            <div class="contact-meta-list">
+              <div class="meta-item">
+                <span class="meta-label">Email</span>
+                <span class="meta-val"><a href="mailto:contact@techstyleventures.com">contact@techstyleventures.com</a></span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Direct Line</span>
+                <span class="meta-val">+91 8930790652</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Headquarters</span>
+                <span class="meta-val">Chandigarh, India — Serving Global Clients</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Availability</span>
+                <span class="meta-val">Accepting Q2/Q3 Partner Engagements</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form id="inquiry-form" class="inquiry-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-name">Full Name *</label>
+                  <input type="text" id="form-name" name="name" placeholder="Alex Morgan" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Work Email *</label>
+                  <input type="email" id="form-email" name="email" placeholder="alex@company.com" required autocomplete="email" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-company">Company</label>
+                  <input type="text" id="form-company" name="company" placeholder="Acme Health or Tech Corp" autocomplete="organization" />
+                </div>
+                <div class="form-group">
+                  <label for="form-service">Target Solution</label>
+                  <select id="form-service" name="service">
+                    <option value="agentic-systems">Agentic AI Systems</option>
+                    <option value="workflow-automation">AI Workflow Automation</option>
+                    <option value="custom-ai-apps">Custom AI Applications (RAG/LLM)</option>
+                    <option value="voice-whatsapp">Voice &amp; WhatsApp AI</option>
+                    <option value="multi-agent">Multi-Agent Platform</option>
+                    <option value="rapid-mvp">Rapid MVP Development</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-details">What manual workflows or challenges do you want to automate? *</label>
+                <textarea id="form-details" name="details" rows="4" placeholder="Briefly describe your process, current tools, and operational goals..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block submit-btn">
+                <span>Send Inquiry</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        
+        <div class="footer-brand-col">
+          <a href="#hero" class="brand-logo" aria-label="TechStyle Ventures Home">
+            <span class="logo-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="2" width="20" height="20" rx="6" fill="#111111"/>
+                <circle cx="8" cy="8" r="2" fill="#4F7EFF"/>
+                <circle cx="16" cy="8" r="2" fill="#4F7EFF"/>
+                <circle cx="12" cy="16" r="2.5" fill="#FFFFFF"/>
+                <path d="M8 8L12 16L16 8" stroke="#4F7EFF" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-text">TechStyle <span class="brand-sub">Ventures</span></span>
+          </a>
+          <p class="footer-tagline">
+            We design autonomous AI agents, intelligent workflows, and custom AI applications that eliminate repetitive work and accelerate business growth.
+          </p>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#services">Agentic AI Systems</a></li>
+            <li><a href="#services">AI Workflow Automation</a></li>
+            <li><a href="#services">Custom AI Applications</a></li>
+            <li><a href="#services">Voice &amp; WhatsApp AI</a></li>
+            <li><a href="#services">Multi-Agent Platforms</a></li>
+            <li><a href="#services">Rapid MVP Development</a></li>
           </ul>
         </div>
 
-        <!-- Company -->
-        <div class="footer-col">
-          <h4>Company</h4>
-          <ul>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#process">Our Process</a></li>
-            <li><a href="#testimonials">Case Studies</a></li>
-            <li><a href="#tech">Tech Stack</a></li>
-            <li><a href="#contact">Careers</a></li>
+        <div class="footer-nav-col">
+          <h4 class="footer-heading">Industries</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#industries">Healthcare &amp; Clinics</a></li>
+            <li><a href="#industries">Manufacturing</a></li>
+            <li><a href="#industries">Logistics &amp; Operations</a></li>
+            <li><a href="#industries">Retail &amp; Commerce</a></li>
+            <li><a href="#industries">SaaS Startups</a></li>
+            <li><a href="#industries">Finance &amp; Services</a></li>
           </ul>
         </div>
 
-        <!-- Legal -->
-        <div class="footer-col">
-          <h4>Legal</h4>
-          <ul>
-            <li><a href="#contact">Privacy Policy</a></li>
-            <li><a href="#contact">Terms of Service</a></li>
-            <li><a href="#contact">Cookie Policy</a></li>
-            <li><a href="#contact">Security</a></li>
+        <div class="footer-nav-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#why-agentic">Why Agentic AI</a></li>
+            <li><a href="#process">Delivery Process</a></li>
+            <li><a href="#case-studies">Case Studies</a></li>
+            <li><a href="#why-us">Elite Pedigree</a></li>
+            <li><a href="#contact">Contact Us</a></li>
           </ul>
         </div>
 
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2025 TechStyle Ventures. All rights reserved.</p>
-        <p>Built with ❤️ by the TechStyle team</p>
+        <p class="copyright">&copy; 2026 TechStyle Ventures. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <span>Enterprise Grade Security</span>
+          <span>•</span>
+          <span>Non-Disclosure Protected</span>
+          <span>•</span>
+          <span>Built with Precision</span>
+        </div>
       </div>
     </div>
   </footer>
 
+  <!-- ==================== BOOKING MODAL ==================== -->
+  <div id="booking-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div>
+          <h3 id="modal-title" class="modal-title">Schedule a 30-Minute AI Strategy Session</h3>
+          <p class="modal-subtitle">Direct discussion with a principal AI systems engineer.</p>
+        </div>
+        <button type="button" class="close-modal-btn" aria-label="Close dialog">&times;</button>
+      </div>
+
+      <form id="modal-booking-form" class="modal-form">
+        <div class="form-group">
+          <label for="modal-name">Your Name *</label>
+          <input type="text" id="modal-name" required placeholder="Jane Doe" />
+        </div>
+        <div class="form-group">
+          <label for="modal-email">Work Email *</label>
+          <input type="email" id="modal-email" required placeholder="jane@company.com" />
+        </div>
+        <div class="form-group">
+          <label for="modal-time">Preferred Strategy Time</label>
+          <select id="modal-time">
+            <option value="this-week">Earliest Available (Next 48 Hours)</option>
+            <option value="next-week">Next Week</option>
+            <option value="custom">Flexible / Contact via Email First</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="modal-notes">Primary Focus Area</label>
+          <input type="text" id="modal-notes" placeholder="e.g. Automate customer support or patient booking" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Confirm Strategy Session</button>
+      </form>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
-  <div id="toast" role="alert" aria-live="polite"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>
