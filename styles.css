@@ -841,6 +841,215 @@ button, input, select, textarea {
   border: 1px solid var(--border-hairline);
 }
 
+/* ---------- 8B. PRODUCTS BUILT BY TECHSTYLE ---------- */
+.products-section {
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+  background: radial-gradient(circle at 50% 0%, rgba(110, 91, 255, 0.07), transparent 60%);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.product-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: 36px 32px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  position: relative;
+  overflow: hidden;
+  transition: all var(--transition-normal);
+}
+
+.product-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+  opacity: 0.75;
+}
+
+.product-card:hover {
+  border-color: var(--border-hover);
+  background-color: var(--bg-card-hover);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.product-badge-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.product-pill {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #a79aff;
+  background-color: rgba(110, 91, 255, 0.16);
+  border: 1px solid rgba(110, 91, 255, 0.3);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+}
+
+.product-origin {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.product-title-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.product-icon-box {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  background: rgba(110, 91, 255, 0.12);
+  border: 1px solid rgba(110, 91, 255, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a79aff;
+}
+
+.product-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.product-tagline {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #a79aff;
+  line-height: 1.4;
+}
+
+.product-pitch {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.product-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.product-problem {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+}
+
+.product-problem p {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.product-metrics-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.product-metric {
+  background: rgba(110, 91, 255, 0.08);
+  border: 1px solid rgba(110, 91, 255, 0.22);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+}
+
+.product-metric-val {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.product-metric-lbl {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.product-capabilities {
+  flex-grow: 1;
+}
+
+.product-feature-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.product-feature-list li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.product-feature-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+}
+
+.product-feature-list strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.product-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: auto;
+}
+
+.product-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 /* ---------- 9. COMPARISON MATRIX (WHY AGENTIC AI) ---------- */
 .comparison-card {
   background: var(--bg-card);
@@ -1596,6 +1805,20 @@ button, input, select, textarea {
   transform: translateY(0);
 }
 
+#toast.error {
+  border-color: rgba(239, 68, 68, 0.65);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6), 0 0 20px rgba(239, 68, 68, 0.25);
+}
+
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
 /* ---------- 19. RESPONSIVE BREAKPOINTS ---------- */
 @media (max-width: 1024px) {
   .hero-grid {
@@ -1614,6 +1837,10 @@ button, input, select, textarea {
   .case-studies-grid,
   .why-us-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
   }
 
   .footer-top {
@@ -1675,6 +1902,7 @@ button, input, select, textarea {
   }
 
   .services-grid,
+  .products-grid,
   .industries-grid,
   .case-studies-grid,
   .why-us-grid {
@@ -1731,5 +1959,13 @@ button, input, select, textarea {
 
   .cta-box {
     padding: 48px 24px;
+  }
+
+  .product-card {
+    padding: 28px 22px;
+  }
+
+  .product-metrics-row {
+    grid-template-columns: 1fr;
   }
 }

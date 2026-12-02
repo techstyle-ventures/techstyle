@@ -144,53 +144,87 @@ document.addEventListener('DOMContentLoaded', () => {
     if (form) {
       form.addEventListener('submit', (e) => {
         e.preventDefault();
-        const submitBtn = form.querySelector('button[type="submit"]');
-        const origText = submitBtn.textContent;
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Scheduling...';
+        if (!form.reportValidity()) return;
 
-        setTimeout(() => {
-          submitBtn.disabled = false;
-          submitBtn.textContent = origText;
-          closeModal();
-          form.reset();
-          showToast('Strategy session requested. Our principal team will reach out within 24 hours.');
-        }, 1000);
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const payload = Object.fromEntries(new FormData(form).entries());
+        payload.formType = 'booking';
+
+        submitFormToApi({
+          form,
+          submitBtn,
+          loadingHtml: 'Scheduling...',
+          payload,
+          successMessage: 'Strategy session requested. Our principal team will reach out within 24 hours.',
+          onSuccess: closeModal,
+        });
       });
     }
   })();
 
   /* ---------- 3. CONTACT FORM SUBMISSION ---------- */
+  async function submitFormToApi({ form, submitBtn, loadingHtml, payload, successMessage, onSuccess }) {
+    const origHtml = submitBtn.innerHTML;
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = loadingHtml;
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        throw new Error(data.error || 'Unable to send your message. Please try again.');
+      }
+
+      form.reset();
+      if (typeof onSuccess === 'function') onSuccess();
+      showToast(successMessage);
+    } catch (err) {
+      showToast(err.message || 'Network error. Please try again.', true);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = origHtml;
+    }
+  }
+
   (function initContactForm() {
     const form = document.getElementById('inquiry-form');
     if (!form) return;
 
     form.addEventListener('submit', (e) => {
       e.preventDefault();
+      if (!form.reportValidity()) return;
+
       const submitBtn = form.querySelector('.submit-btn');
-      const origHtml = submitBtn.innerHTML;
+      const payload = Object.fromEntries(new FormData(form).entries());
+      payload.formType = 'inquiry';
 
-      submitBtn.disabled = true;
-      submitBtn.innerHTML = '<span>Processing...</span>';
-
-      setTimeout(() => {
-        form.reset();
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = origHtml;
-        showToast('Inquiry received. Our systems engineering team will review and reply within 1 business day.');
-      }, 1200);
+      submitFormToApi({
+        form,
+        submitBtn,
+        loadingHtml: '<span>Processing...</span>',
+        payload,
+        successMessage: 'Inquiry received. Our systems engineering team will review and reply within 1 business day.',
+      });
     });
   })();
 
   /* ---------- 4. TOAST NOTIFICATION ---------- */
-  function showToast(message) {
+  let toastTimer = null;
+  function showToast(message, isError = false) {
     const toast = document.getElementById('toast');
     if (!toast) return;
 
     toast.textContent = message;
+    toast.classList.toggle('error', Boolean(isError));
     toast.classList.add('show');
 
-    setTimeout(() => {
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
       toast.classList.remove('show');
     }, 4500);
   }
