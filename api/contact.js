@@ -116,7 +116,7 @@ module.exports = async function handler(req, res) {
   }
 
   const toEmail = process.env.CONTACT_TO_EMAIL || 'ggill@alumni.cmu.edu';
-  const fromEmail = process.env.CONTACT_FROM_EMAIL || 'TechStyle Ventures <onboarding@resend.dev>';
+  const fromEmail = process.env.CONTACT_FROM_EMAIL || 'TechStyle Ventures <noreply@techstyleventures.com>';
   const { subject, html, text } = buildEmailContent(data);
 
   try {
@@ -139,8 +139,15 @@ module.exports = async function handler(req, res) {
     if (!resendRes.ok) {
       const errText = await resendRes.text();
       console.error('Resend API error:', resendRes.status, errText);
+      let detail = '';
+      try {
+        const parsed = JSON.parse(errText);
+        if (parsed && parsed.message) detail = ` (${parsed.message})`;
+      } catch {
+        // ignore non-JSON error body
+      }
       return res.status(502).json({
-        error: 'Unable to deliver your message right now. Please try again or email ggill@alumni.cmu.edu.',
+        error: `Unable to deliver your message right now${detail}. Please try again or email ggill@alumni.cmu.edu.`,
       });
     }
 
