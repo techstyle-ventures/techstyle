@@ -111,11 +111,11 @@ module.exports = async function handler(req, res) {
   if (!apiKey) {
     console.error('RESEND_API_KEY is not configured');
     return res.status(500).json({
-      error: 'Email service is not configured yet. Please email ggill@alumni.cmu.edu directly.',
+      error: 'Email service is not configured yet. Please email contact@reyanlabs.com directly.',
     });
   }
 
-  const toEmail = process.env.CONTACT_TO_EMAIL || 'ggill@alumni.cmu.edu';
+  const toEmail = process.env.CONTACT_TO_EMAIL || 'contact@reyanlabs.com';
   const fromEmail = process.env.CONTACT_FROM_EMAIL || 'TechStyle Ventures <noreply@techstyleventures.com>';
   const { subject, html, text } = buildEmailContent(data);
 
@@ -147,7 +147,7 @@ module.exports = async function handler(req, res) {
         // ignore non-JSON error body
       }
       return res.status(502).json({
-        error: `Unable to deliver your message right now${detail}. Please try again or email ggill@alumni.cmu.edu.`,
+        error: `Unable to deliver your message right now${detail}. Please try again or email contact@reyanlabs.com.`,
       });
     }
 
