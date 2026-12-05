@@ -1,0 +1,34 @@
+# TechStyle Ventures
+
+> Enterprise AI automation consultancy and product studio eliminating operational bottlenecks in 2–4 weeks without replacing your existing software stack.
+
+- Website: https://www.techstyleventures.com/
+- Contact Email: contact@reyanlabs.com
+- Phone: +91 8930790652
+- Headquarters: Chandigarh, India (Serving Global Clients)
+
+## What TechStyle Ventures Solves (2026 Enterprise Pain Points)
+- **Manual Reporting & Fragmented Data:** Automated data pipelines and live executive reporting across disconnected systems.
+- **Brittle Spreadsheet Operations:** Turnkey spreadsheet-to-WhatsApp automation (via PingSheet) for APQP, procurement, inventory, and supplier follow-ups.
+- **Customer Support & Triage Bottlenecks:** 24/7 AI support, appointment booking, and voice/WhatsApp receptionists.
+- **Broken Employee Onboarding & Insecure Offboarding:** Automated HR/IT provisioning and instant permission revocation checklists.
+- **Poor Lead Data Quality & CRM Decay:** Continuous AI lead enrichment, deduplication, and qualification routing.
+- **Reconciliation Errors, Compliance & Tool Bloat:** Exception-first AI agents for financial reconciliation, license/regulatory tracking, and unified approvals.
+
+## Core Services
+- **Agentic AI Systems:** Autonomous multi-step AI agents for operations, support, and internal workflows.
+- **AI Workflow Automation:** End-to-end integration across CRMs, ERPs, databases, email, and spreadsheets.
+- **Custom AI Applications (RAG / LLM):** Production web applications with low-latency vector search and enterprise guardrails.
+- **Voice & WhatsApp AI:** Low-latency voice agents and WhatsApp Business API assistants for scheduling and support.
+- **Rapid MVP Development:** Production-ready AI products shipped in 3–4 weeks.
+
+## Products Built by TechStyle Ventures
+### PingSheet
+- **Summary:** Turns existing Excel or Google Sheets project trackers into an automated WhatsApp follow-up engine while keeping the spreadsheet as the single source of truth.
+- **Audience:** Automotive & manufacturing suppliers, factory project managers, procurement/tooling teams, and operations leaders.
+- **Capabilities:** Automated WhatsApp reminders and escalations, 2-way 1-tap/text/voice status capture, Google Sheets sync and Excel/CSV import, on-demand WhatsApp reports/exports, and stage-gate approvals with audit logs.
+
+### ReyanLabs
+- **URL:** https://reyanlabs.com
+- **Summary:** Unified AI operating system for hospitals, clinics, and doctors—cutting charting time by 2 hours/day and reducing patient no-shows by 40%.
+- **Capabilities:** Ambient AI Medical Scribe (SOAP notes and EMR sync), WhatsApp/SMS/Voice AI Receptionist, OPD Queue & Care OS, and HIPAA/ISO 27001/SOC 2/GDPR/ABHA/DHA/NHS GP Connect compliance readiness.

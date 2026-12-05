@@ -1570,6 +1570,71 @@ button, input, select, textarea {
   line-height: 1.65;
 }
 
+/* ---------- 13B. FAQ (AEO) ---------- */
+.faq-list {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-item {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-subtle);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.faq-item[open] {
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-card);
+}
+
+.faq-question {
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 24px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question::after {
+  content: "+";
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--accent-main);
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.faq-item[open] .faq-question::after {
+  content: "−";
+}
+
+.faq-answer {
+  padding: 0 24px 22px 24px;
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.faq-answer a {
+  color: var(--accent-main);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
 /* ---------- 14. CTA BANNER (FUELED STYLE LUXURY) ---------- */
 .cta-section {
   padding: 90px 0;
