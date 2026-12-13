@@ -9,7 +9,7 @@
 
 ## What TechStyle Ventures Solves (2026 Enterprise Pain Points)
 - **Manual Reporting & Fragmented Data:** Automated data pipelines and live executive reporting across disconnected systems.
-- **Brittle Spreadsheet Operations:** Turnkey spreadsheet-to-WhatsApp automation (via PingSheet) for APQP, procurement, inventory, and supplier follow-ups.
+- **Brittle Spreadsheet Operations:** Turnkey spreadsheet-to-WhatsApp automation (via OpsTally) for APQP, procurement, inventory, and supplier follow-ups.
 - **Customer Support & Triage Bottlenecks:** 24/7 AI support, appointment booking, and voice/WhatsApp receptionists.
 - **Broken Employee Onboarding & Insecure Offboarding:** Automated HR/IT provisioning and instant permission revocation checklists.
 - **Poor Lead Data Quality & CRM Decay:** Continuous AI lead enrichment, deduplication, and qualification routing.
@@ -23,7 +23,8 @@
 - **Rapid MVP Development:** Production-ready AI products shipped in 3–4 weeks.
 
 ## Products Built by TechStyle Ventures
-### PingSheet
+### OpsTally
+- **URL:** https://opstally.com
 - **Summary:** Turns existing Excel or Google Sheets project trackers into an automated WhatsApp follow-up engine while keeping the spreadsheet as the single source of truth.
 - **Audience:** Automotive & manufacturing suppliers, factory project managers, procurement/tooling teams, and operations leaders.
 - **Capabilities:** Automated WhatsApp reminders and escalations, 2-way 1-tap/text/voice status capture, Google Sheets sync and Excel/CSV import, on-demand WhatsApp reports/exports, and stage-gate approvals with audit logs.
